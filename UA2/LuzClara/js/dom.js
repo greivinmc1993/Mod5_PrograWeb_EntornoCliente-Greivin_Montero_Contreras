@@ -1,24 +1,25 @@
 // dom.js - Recorre el árbol de nodos de index.html (al final del body)
 
-console.log(`Título de la página: ${document.title}`);                    //* TEXTO QUE ESTA DENTRO DE TITULO
+//texto que está dentro de la etiquta <title>
+console.log(`Título de la página: ${document.title}`);
+//es el nodo <html>: la raiz de todos los elementos
+const raiz = document.documentElement;
+console.log(`Raíz: ${raiz.tagName} · hijos: ${raiz.children.length}`);
 
-const raiz = document.documentElement;                                    //* JALA TODO LO DE RAIZ QUE ES EL HTML
-console.log(`Raíz: ${raiz.tagName} · hijos: ${raiz.children.length}`);    //* MUESTRA LA TAG DE HTML Y LUEGO LOS HIJOS DIRECTOS DENTRO DE HTML
-
-const cuerpo = document.body;                                             //* JALA EL NODO DE BODY
-for (const hijo of cuerpo.children) {                                     //* MUESTRA TODAS LAS ETIQUETAS DEL BODY MENOS LAS SCRIPT
+//accede al nodo <body>
+const cuerpo = document.body;
+//recorre los hijos directos de body o saltando los nodos script
+for (const hijo of cuerpo.children) {
   if (hijo.tagName !== "SCRIPT") {
+    //muestra la etiqueta del hijo y su id (ejmp: MAIN . id contenido)
     console.log(`Hijo de <body>: ${hijo.tagName} · id ${hijo.id}`);
   }
 }
-
-const principal = cuerpo.children[1];                                     //* LLAMA AL SEGUNDO HIJO DIRECTO DEL BODY QUE ES MAIN
-console.log(`Padre de <main>: ${principal.parentElement.tagName}`);       //* MUESTRA QUIEN ES EL PADRE DE PRINCIPAL
-console.log(`Primer hijo de <main>: ${principal.firstElementChild.id}`);  //* LLAMA EL PRIMER HIJO DE TIPO ID
-console.log(`Secciones dentro de <main>: ${principal.children.length}`);  //* MUESTRA CUANTOS HIJOS DIRECTOS TIENE PRINCIPAL QUE SERIA BODY
-
-console.log("");
-console.log("FIN DEL DOM.JS");
-console.log("");
-
-
+//children[1] = segundo hijo de <body> (posición 1: <main>)
+const principal = cuerpo.children[1];
+//parentElement SUBE un nivel: el padre de <main> es <body>
+console.log(`Padre de <main>: ${principal.parentElement.tagName}`);
+// firstElementChild BAJA un nivel: al primer hijo de <main>
+console.log(`Primer hijo de <main>: ${principal.firstElementChild.id}`);
+//children.length: cuántas secciones hay dentro de <main>
+console.log(`Secciones dentro de <main>: ${principal.children.length}`);

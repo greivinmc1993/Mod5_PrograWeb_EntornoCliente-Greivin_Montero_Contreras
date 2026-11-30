@@ -1,4 +1,4 @@
-//! MODELO: LOS DATOS DE LAS RESERVAS Y SUS REGLAS
+// modelo.js - MODELO: Los datos de las reservas y sus reglas
 class Reserva {
   //clase con su nombre
   constructor(cliente, servicio, precio) {
