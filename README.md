@@ -163,8 +163,8 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
 <br>
 </details>
 
-<details>
-<summary open><b>Unidad 2 · Manipulación del DOM e interactividad web (sesiones 10 a 21)</b></summary>
+<details open>
+<summary><b>Unidad 2 · Manipulación del DOM e interactividad web (sesiones 10 a 21)</b></summary>
 <br>
 <table>
     <thead>
