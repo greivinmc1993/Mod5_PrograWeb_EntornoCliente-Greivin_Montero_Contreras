@@ -56,7 +56,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
 
 <h2>📋 Registro de evidencias</h2>
 
-<details open>
+<details>
 <summary><b>Unidad 1 · Elaboración de componentes de software con JavaScript (sesiones 1 a 9)</b></summary>
 <br>
 <table>
@@ -164,7 +164,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
 </details>
 
 <details>
-<summary><b>Unidad 2 · Manipulación del DOM e interactividad web (sesiones 10 a 21)</b></summary>
+<summary open><b>Unidad 2 · Manipulación del DOM e interactividad web (sesiones 10 a 21)</b></summary>
 <br>
 <table>
     <thead>
@@ -175,32 +175,36 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
             <th align="center">Trabajo</th>
             <th align="center">Captura</th>
             <th align="center">Refuerzo</th>
+            <th align="center">Cuestionario</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td align="center">S10</td>
             <td>El DOM y sus selectores</td>
-            <td align="left">(Completar al terminar la sesión)</td>
-            <td align="center"><a href="UA2/S10/" target="_blank" rel="noopener">Ver</a></td>
-            <td align="center"><a href="UA2/S10/capturas/" target="_blank" rel="noopener">Ver</a></td>
-            <td align="center"><a href="UA1/S5-16-11-2026/Refuerzo/Refuerzo_S05_Numeros_Textos_Fechas_Greivin_Montero_Contreras.pdf" target="_blank" rel="noopener">PDF</a></td>
+            <td align="left">Aprendí a integrar funciones, objetos, clases y MVC.</td>
+            <td align="center"><a href="UA2/S10-26-11-2026/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA2/S10-26-11-2026/capturas/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA2/S10-26-11-2026/Refuerzo/Refuerzo_S10_Repaso_Objetos_Clases_MVC_Greivin_Montero_Contreras.pdf" target="_blank" rel="noopener">PDF</a></td>
+            <td align="center"><a href="UA2/S10-26-11-2026/Cuestionario_S10_Repaso_Objetos_Clases_MVC.md" target="_blank" rel="noopener">Ver</a></td>
         </tr>
         <tr>
             <td align="center">S11</td>
             <td>Eventos</td>
-            <td align="left">(Completar al terminar la sesión)</td>
-            <td align="center"><a href="UA2/S11/" target="_blank" rel="noopener">Ver</a></td>
-            <td align="center"><a href="UA2/S11/capturas/" target="_blank" rel="noopener">Ver</a></td>
-            <td align="center"><a href="UA1/S5-16-11-2026/Refuerzo/Refuerzo_S05_Numeros_Textos_Fechas_Greivin_Montero_Contreras.pdf" target="_blank" rel="noopener">PDF</a></td>
+            <td align="left">Aprendí a responder a clics, teclas y movimientos con eventos.</td>
+            <td align="center"><a href="UA2/S11-30-11-2026/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA2/S11-30-11-2026/capturas/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA2/S11-30-11-2026/Refuerzo/Refuerzo_S11_Eventos_Mouse_Teclado_Greivin_Montero_Contreras.pdf" target="_blank" rel="noopener">PDF</a></td>
+            <td align="center"><a href="UA2/S11-30-11-2026/Cuestionario_S11_Eventos_Mouse_Teclado.md" target="_blank" rel="noopener">Ver</a></td>
         </tr>
         <tr>
             <td align="center">S12</td>
             <td>Modificación de estilos con JavaScript</td>
-            <td align="left">(Completar al terminar la sesión)</td>
-            <td align="center"><a href="UA2/S12/" target="_blank" rel="noopener">Ver</a></td>
-            <td align="center"><a href="UA2/S12/capturas/" target="_blank" rel="noopener">Ver</a></td>
-            <td align="center"><a href="UA1/S5-16-11-2026/Refuerzo/Refuerzo_S05_Numeros_Textos_Fechas_Greivin_Montero_Contreras.pdf" target="_blank" rel="noopener">PDF</a></td>
+            <td align="left">Aprendí a controlar formularios y ejecutar código al cargar.</td>
+            <td align="center"><a href="UA2/S12-1-12-2026/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA2/S12-1-12-2026/capturas/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA2/S12-1-12-2026/Refuerzo/Refuerzo_S12_Eventos_Formularios_Carga_Greivin_Montero_Contreras.pdf" target="_blank" rel="noopener">PDF</a></td>
+            <td align="center"><a href="UA2/S12-1-12-2026/Cuestionario_S12_Eventos_Formularios_Carga.md" target="_blank" rel="noopener">Ver</a></td>
         </tr>
         <tr>
             <td align="center">S13</td>
