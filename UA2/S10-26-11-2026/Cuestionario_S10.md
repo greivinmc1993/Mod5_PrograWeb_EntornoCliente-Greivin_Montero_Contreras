@@ -1,35 +1,97 @@
 # Cuestionario de Repaso: El DOM y sus Selectores
 
-**Instrucciones:** Intenta responder cada pregunta mentalmente o en tu cuaderno antes de desplegar la sección de respuestas al final.
+**Instrucciones:** Resuelve las 7 preguntas de selección única y las 3 de respuesta corta antes de desplegar la sección de respuestas al final.
 
-### Preguntas
+---
 
-1. **¿Por qué necesitamos utilizar el DOM si ya sabemos mostrar resultados mediante `console.log()`?**
-2. **¿Cuál es la diferencia fundamental de sintaxis entre `document.getElementById("cabecera")` y `document.querySelector("#cabecera")`?**
-3. **Si una página tiene tres tarjetas con la clase `tarjeta`, ¿qué devuelve exactamente `document.querySelector(".tarjeta")`?**
-4. **¿Qué error ocurre en la consola si intentas ejecutar `.forEach()` directamente sobre el resultado de `document.getElementsByClassName("tarjeta")` y cómo puedes solucionarlo?**
-5. **En un archivo HTML, si colocas `<script src="js/app.js"></script>` dentro del `<head>` sin el atributo `defer`, ¿qué devolverá `document.getElementById("titulo")` y por qué?**
-6. **¿Qué diferencia visual vería el usuario en pantalla entre ejecutar `nodo.innerHTML = "<strong>₡45 000</strong>"` y `nodo.textContent = "<strong>₡45 000</strong>"`?**
-7. **Menciona en orden los tres pasos obligatorios para crear e insertar un nuevo elemento `<li>` al final de una lista `<ul>`.**
-8. **¿Qué combinación de propiedades utilizarías para obtener el nombre en MAYÚSCULAS de la etiqueta padre de un elemento guardado en la variable `precio`?**
-9. **En un formulario con botones de opción (`<input type="radio" name="nivel">`), ¿qué método es el más adecuado para obtener todos los controles del grupo y qué propiedad lee el dato que envía cada opción?**
-10. **En una vista MVC que renderiza una lista dinámica en el HTML, ¿para qué sirve ejecutar `lista.innerHTML = "";` antes de iniciar el ciclo que agrega los `<li>`?**
+### Parte I: Selección Única (7 preguntas)
+
+**1. Tienes una página con cuatro tarjetas `<article class="tarjeta">`. Si ejecutas `const x = document.querySelector(".tarjeta");`, ¿qué almacena la variable `x`?**
+* A) Una lista (`NodeList`) con las cuatro tarjetas.
+* B) Únicamente la primera tarjeta que aparece en el HTML.
+* C) Un error de sintaxis porque falta usar `querySelectorAll`.
+* D) El texto interno de las cuatro tarjetas concatenado.
+
+**2. Colocas `<script src="js/app.js"></script>` dentro de la etiqueta `<head>` sin el atributo `defer`. Al abrir la consola (F12), aparece `Uncaught TypeError: Cannot read properties of null (reading 'textContent')`. ¿Cuál es la causa real?**
+* A) El archivo `app.js` está mal enlazado en la carpeta.
+* B) Se escribió el símbolo `#` dentro de `getElementById`.
+* C) El navegador ejecutó el JavaScript antes de leer y construir los elementos del `<body>`.
+* D) La propiedad `textContent` solo funciona dentro de funciones flecha.
+
+**3. Observa el siguiente código:**
+```javascript
+const parrafos = document.getElementsByTagName("p");
+parrafos.forEach((p) => console.log(p.textContent));
+```
+**¿Qué ocurrirá al ejecutarlo en el navegador?**
+* A) Imprimirá el texto de todos los párrafos en consola.
+* B) Lanzará un `TypeError: parrafos.forEach is not a function` porque devuelve una `HTMLCollection`.
+* C) Devolverá `undefined` sin mostrar nada en consola.
+* D) Imprimirá únicamente el primer párrafo de la página.
+
+**4. Necesitas seleccionar el elemento `<header id="cabecera">` usando `getElementById`. ¿Cuál es la sintaxis correcta?**
+* A) `document.getElementById("#cabecera")`
+* B) `document.getElementById(".cabecera")`
+* C) `document.getElementById("cabecera")`
+* D) `document.getElementById("header#cabecera")`
+
+**5. En el ejercicio del árbol de nodos (`UA2/S10/arbol/index.html`), el `<body>` contiene un `<h1>`, un `<p>`, un `<ul>` y al final un `<script src="js/arbol.js"></script>`. ¿Qué valor devuelve `document.body.children.length`?**
+* A) `3`, porque las etiquetas `<script>` no forman parte del DOM.
+* B) `4`, porque `<script>` también es un nodo hijo directo de `<body>`.
+* C) `7`, porque cuenta también los tres `<li>` internos de la lista.
+* D) `2`, porque solo cuenta encabezados y párrafos.
+
+**6. Ejecutas las siguientes instrucciones sobre un párrafo `<p id="precio">Precio: <span id="valor">₡4 500</span></p>`:**
+```javascript
+const p = document.querySelector("#precio");
+p.innerHTML = "Precio: <strong>₡5 000</strong>";
+console.log(document.getElementById("valor"));
+```
+**¿Qué mostrará la consola en esa última línea?**
+* A) `<span id="valor">₡4 500</span>`
+* B) `"₡5 000"`
+* C) `null`, porque `innerHTML` reemplazó todo el contenido anterior del párrafo (incluyendo el `<span>`).
+* D) `undefined`, porque `getElementById` no busca dentro de párrafos.
+
+**7. En un formulario tienes tres botones de opción (`<input type="radio" name="nivel" value="basica">`). ¿Qué combinación permite obtener todos los controles del grupo y leer el dato interno de cada uno?**
+* A) `document.getElementsByName("nivel")` y la propiedad `.value`
+* B) `document.querySelector(".nivel")` y la propiedad `.textContent`
+* C) `document.getElementsByClassName("nivel")` y la propiedad `.innerHTML`
+* D) `document.getElementById("nivel")` y la propiedad `.tagName`
+
+---
+
+### Parte II: Respuesta Corta (3 preguntas)
+
+**8. ¿Qué diferencia visual verá el usuario en la página si ejecutas `titulo.textContent = "<em>Hola</em>"` frente a `titulo.innerHTML = "<em>Hola</em>"`?**
+
+**9. Escribe las tres líneas de código necesarias (en orden) para crear un elemento `<li>`, asignarle el texto `"Feriados: cerrado"` e insertarlo al final de una lista guardada en la constante `horario`.**
+
+**10. En el patrón MVC visto en Casa Tomillo (`vista.js`), ¿por qué se ejecuta `lista.innerHTML = "";` antes de recorrer el arreglo de inscritos para crear los `<li>`?**
 
 ---
 
 <details>
-<summary><b>Ver respuestas para autoevaluación</b></summary>
+<summary><b>Ver respuestas</b></summary>
 
-1. Porque el cliente (usuario final) no abre ni ve la consola del navegador; el DOM permite leer y modificar los elementos visibles de la página web.
-2. `getElementById` recibe el nombre del identificador **sin** el símbolo `#`, mientras que `querySelector` utiliza sintaxis de selector CSS y **sí requiere** el `#`.
-3. Devuelve únicamente **el primer** nodo que encuentra con esa clase (un solo elemento), ignorando las demás tarjetas.
-4. Ocurre un `TypeError: ...forEach is not a function` porque devuelve una `HTMLCollection`. Se soluciona recorriéndola con un ciclo `for...of` o utilizando `document.querySelectorAll(".tarjeta")`.
-5. Devolverá `null`, porque el navegador lee el HTML de arriba hacia abajo y ejecuta el JavaScript antes de haber construido los nodos del `<body>`.
-6. Con `innerHTML` el navegador interpreta la etiqueta y muestra **₡45 000** en negrita. Con `textContent` muestra literalmente el texto `<strong>₡45 000</strong>` con las etiquetas visibles.
-7. 1) Crear el nodo en memoria (`document.createElement("li")`), 2) Llenar su contenido (`li.textContent = "..."`), y 3) Insertarlo en el DOM (`lista.append(li)`).
-8. `precio.parentElement.tagName`
-9. Se utiliza `document.getElementsByName("nivel")` y se lee la propiedad `.value` de cada control.
-10. Sirve para limpiar o vaciar el contenido anterior del contenedor y evitar que los elementos nuevos se dupliquen debajo de los anteriores cada vez que se actualiza la vista.
+### Respuestas Parte I: Selección Única
+1. **B)** `querySelector` devuelve únicamente el **primer** nodo que coincide con el selector CSS.
+2. **C)** El navegador lee de arriba hacia abajo; si el `<script>` está en `<head>` sin `defer`, corre antes de que existan los nodos del `<body>` y los selectores devuelven `null`.
+3. **B)** `getElementsByTagName` devuelve una `HTMLCollection`, la cual no posee el método `.forEach()` (debe recorrerse con `for...of` o usar `querySelectorAll`).
+4. **C)** `getElementById` recibe el identificador como texto plano, **sin** `#`.
+5. **B)** `4`, ya que `<script>` es un elemento HTML hijo directo de `<body>`.
+6. **C)** `null`. Al asignar un nuevo `innerHTML` al párrafo padre, todo su contenido HTML previo (incluido `<span id="valor">`) fue destruido y reemplazado.
+7. **A)** `document.getElementsByName("nivel")` agrupa los controles por su atributo `name` y `.value` lee el valor que envía cada opción.
+
+### Respuestas Parte II: Respuesta Corta
+8. Con `textContent` el usuario verá literalmente las etiquetas escritas en pantalla (`<em>Hola</em>`). Con `innerHTML` el navegador interpreta la etiqueta y muestra la palabra *Hola* en letra cursiva.
+9. 
+```javascript
+const li = document.createElement("li");
+li.textContent = "Feriados: cerrado";
+horario.append(li);
+```
+10. Para vaciar/limpiar la lista HTML anterior antes de volver a dibujarla, evitando que los inscritos previos se dupliquen cada vez que se actualiza la vista.
 
 </details>
 
