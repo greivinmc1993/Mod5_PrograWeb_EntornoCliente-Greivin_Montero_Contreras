@@ -186,7 +186,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
             <td align="center"><a href="UA2/S10-26-11-2026/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S10-26-11-2026/capturas/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S10-26-11-2026/Refuerzo/Refuerzo_S10_Repaso_Objetos_Clases_MVC_Greivin_Montero_Contreras.pdf" target="_blank" rel="noopener">PDF</a></td>
-            <td align="center"><a href="UA2/S10-26-11-2026/Cuestionario_S10_Repaso_Objetos_Clases_MVC.md" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA2/S10-26-11-2026/Cuestionario_S10.md" target="_blank" rel="noopener">Ver</a></td>
         </tr>
         <tr>
             <td align="center">S11</td>
