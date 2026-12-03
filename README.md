@@ -750,6 +750,52 @@ Marcá **Sí** si podés explicar o hacer el ejercicio por tu cuenta. Si todaví
 </details>
 
 
+<details>
+<summary><b>Clase 10 · 26/11/2026 · El DOM: árbol de nodos y selectores</b></summary>
+
+**El árbol de UA2/S10/arbol/index.html** (complete con ├─ y └─)
+
+## Clase 10 · 26/11/2026 · El DOM: árbol de nodos y selectores
+
+### El árbol de UA2/S10/arbol/index.html
+
+```text
+BODY
+├── H1
+├── P
+├── UL
+│   ├── LI
+│   ├── LI
+│   └── LI
+└── SCRIPT
+```
+
+### ¿Qué muestra? (UA2/S10/predice)
+
+| # | Código | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `document.getElementById("titulo").textContent` | Menú del día | Sí |
+| 2 | `document.getElementsByClassName("plato").length` | 2 | Sí |
+| 3 | `document.querySelector(".plato").textContent` | Olla de carne | Sí |
+| 4 | `document.querySelectorAll("li")[1].textContent` | Arroz con leche | Sí |
+| 5 | `document.getElementById("precio").parentElement.tagName` | P | Sí |
+| 6 | `p.textContent` después del innerHTML | Precio: ₡5 000 | Sí |
+| 7 | `document.getElementById("precio")` después del innerHTML | null | Sí |
+
+### Autoevaluación
+
+| Indicador | Sí | Aún no |
+|---|:---:|:---:|
+| Explico qué es el DOM y dibujo un árbol de nodos. | X | |
+| Busco un nodo por id y con querySelector. | X | |
+| Busco varios por clase, etiqueta, name y con querySelectorAll. | X | |
+| Distingo textContent de innerHTML. | X | |
+| Creo un nodo y lo agrego con append. | X | |
+| Cambio la vista de la miniaplicación sin tocar el modelo. | X | |
+
+</details>
+
+
 > 📌 **AQUÍ SE PEGAN LOS BLOQUES NUEVOS.** Pegue el bloque de cada clase (desde `<details>` hasta `</details>`) justo **arriba** de este aviso. El aviso queda siempre al final de la sección.
 
 ---
