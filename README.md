@@ -190,7 +190,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         </tr>
         <tr>
             <td align="center">S11</td>
-            <td>Eventos</td>
+            <td>Recuperación: prácticas pendientes de S09 y S10 </td>
             <td align="left">Aprendí a responder a clics, teclas y movimientos con eventos.</td>
             <td align="center"><a href="UA2/S11-30-11-2026/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S11-30-11-2026/capturas/" target="_blank" rel="noopener">Ver</a></td>
@@ -199,8 +199,8 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         </tr>
         <tr>
             <td align="center">S12</td>
-            <td>Modificación de estilos con JavaScript</td>
-            <td align="left">Aprendí a controlar formularios y ejecutar código al cargar.</td>
+            <td>Eventos</td>
+            <td align="left">Aprendí a responder a clics, teclas y movimientos con eventos.</td>
             <td align="center"><a href="UA2/S12-1-12-2026/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S12-1-12-2026/capturas/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S12-1-12-2026/Refuerzo/Refuerzo_S12_Eventos_Formularios_Carga_Greivin_Montero_Contreras.pdf" target="_blank" rel="noopener">PDF</a></td>
@@ -208,15 +208,15 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         </tr>
         <tr>
             <td align="center">S13</td>
-            <td>Estados de controles: radio, checkbox y select</td>
-            <td align="left">(Completar al terminar la sesión)</td>
+            <td>Modificación de estilos con JavaScript </td>
+            <td align="left">Aprendí a controlar formularios y ejecutar código al cargar.</td>
             <td align="center"><a href="UA2/S13/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S13/capturas/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA1/S5-16-11-2026/Refuerzo/Refuerzo_S05_Numeros_Textos_Fechas_Greivin_Montero_Contreras.pdf" target="_blank" rel="noopener">PDF</a></td>
         </tr>
         <tr>
             <td align="center">S14</td>
-            <td>JSON: sintaxis, estructura y validadores</td>
+            <td>Estados de controles: radio, checkbox y select</td>
             <td align="left">(Completar al terminar la sesión)</td>
             <td align="center"><a href="UA2/S14/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S14/capturas/" target="_blank" rel="noopener">Ver</a></td>
@@ -224,7 +224,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         </tr>
         <tr>
             <td align="center">S15</td>
-            <td>JSON y servicios web</td>
+            <td>JSON: sintaxis, estructura y validadores </td>
             <td align="left">(Completar al terminar la sesión)</td>
             <td align="center"><a href="UA2/S15/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S15/capturas/" target="_blank" rel="noopener">Ver</a></td>
@@ -232,7 +232,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         </tr>
         <tr>
             <td align="center">S16</td>
-            <td>Geolocalización</td>
+            <td>JSON y servicios web</td>
             <td align="left">(Completar al terminar la sesión)</td>
             <td align="center"><a href="UA2/S16/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S16/capturas/" target="_blank" rel="noopener">Ver</a></td>
@@ -240,7 +240,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         </tr>
         <tr>
             <td align="center">S17</td>
-            <td>Almacenamiento local</td>
+            <td>Geolocalización y almacenamiento local </td>
             <td align="left">(Completar al terminar la sesión)</td>
             <td align="center"><a href="UA2/S17/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S17/capturas/" target="_blank" rel="noopener">Ver</a></td>
@@ -256,7 +256,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         </tr>
         <tr>
             <td align="center">S19</td>
-            <td>Repaso de la UA2 · ¿Qué es accesibilidad?</td>
+            <td>Actividad de comprobación N.º 1 (1.ª oportunidad)</td>
             <td align="left">(Completar al terminar la sesión)</td>
             <td align="center"><a href="UA2/S19/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S19/capturas/" target="_blank" rel="noopener">Ver</a></td>
@@ -264,7 +264,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         </tr>
         <tr>
             <td align="center">S20</td>
-            <td>Actividad de comprobación N.º 1</td>
+            <td>AC N.º 1 (cierre) · 2.ª oportunidad o refuerzo </td>
             <td align="left">(Completar al terminar la sesión)</td>
             <td align="center"><a href="UA2/AC1/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/AC1/capturas/" target="_blank" rel="noopener">Ver</a></td>
@@ -272,7 +272,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         </tr>
         <tr>
             <td align="center">S21</td>
-            <td>AC N.º 1 (cierre) · 2.ª oportunidad o refuerzo</td>
+            <td>Devolución de la AC N.º 1 · ¿Qué es accesibilidad? </td>
             <td align="left">(Completar al terminar la sesión)</td>
             <td align="center"><a href="UA2/AC1/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/AC1/capturas/" target="_blank" rel="noopener">Ver</a></td>
