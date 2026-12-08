@@ -1,0 +1,57 @@
+/* S13 · Estilos de la lista de pendientes. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem;
+  color: #232323;
+  background: #FAF7F2;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.contenedor {
+  width: min(100%, 42rem);
+  margin: 2rem auto;
+}
+
+h1 {
+  color: #3D5A40;
+}
+
+#pendientes {
+  display: grid;
+  gap: 0.7rem;
+  padding: 0;
+  list-style: none;
+}
+
+#pendientes li {
+  padding: 0.9rem 1rem;
+  border: 1px solid #DDD5C8;
+  border-radius: 0.6rem;
+  background: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease, opacity 0.3s ease;
+}
+
+#pendientes li:hover {
+  border-color: #3D5A40;
+}
+
+#pendientes li.hecha {
+  color: #667568;
+  background: #E8F1E9;
+  text-decoration: line-through;
+  opacity: 0.8;
+}
+
+#resumen {
+  padding: 0.8rem 1rem;
+  border-radius: 0.5rem;
+  color: #fff;
+  background: #3D5A40;
+  font-weight: 700;
+}

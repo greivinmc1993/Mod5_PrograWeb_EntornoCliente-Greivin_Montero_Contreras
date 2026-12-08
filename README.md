@@ -209,7 +209,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
         <tr>
             <td align="center">S13</td>
             <td>Modificación de estilos con JavaScript </td>
-            <td align="left">Aprendí a controlar formularios y ejecutar código al cargar.</td>
+            <td align="left">Aprendí a cambiar estilos y estados visuales usando style y classList.</td>
             <td align="center"><a href="UA2/S13/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S13/capturas/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA1/S5-16-11-2026/Refuerzo/Refuerzo_S05_Numeros_Textos_Fechas_Greivin_Montero_Contreras.pdf" target="_blank" rel="noopener">PDF</a></td>
@@ -794,6 +794,212 @@ BODY
 | Cambio la vista de la miniaplicación sin tocar el modelo. | X | |
 
 </details>
+
+<details>
+<summary><b>Clase 11 · 27/11/2026 · Eventos</b></summary>
+
+**¿Qué pasa?** (prediga y luego compruebe en su sitio)
+
+| # | Situación | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `boton.addEventListener("click", avisar())` | `avisar()` se ejecuta inmediatamente al registrar el evento. Su valor de retorno se pasa como segundo argumento, en lugar de pasar la función para que se ejecute al hacer clic. Si no devuelve una función, el navegador producirá un error porque el callback no es válido. Lo correcto es `boton.addEventListener("click", avisar)`. | Pendiente de probar en el sitio |
+| 2 | `boton.addEventListener("onclick", avisar)` | El evento no se registra correctamente porque `addEventListener()` espera el nombre sin el prefijo `on`. Debe escribirse `"click"`, no `"onclick"`. | Pendiente de probar en el sitio |
+| 3 | `form.addEventListener("submit", () => { … })` sin `preventDefault` | El navegador ejecuta el comportamiento predeterminado del formulario. Normalmente envía los datos y recarga o navega la página, según los atributos del formulario. Para evitarlo y controlar el envío con JavaScript se utiliza `evento.preventDefault()`. | Pendiente de probar en el sitio |
+| 4 | `Doble clic en un título de clic.js` | Si `clic.js` registra el evento `dblclick`, su callback se ejecuta al completar el doble clic. Si solo registra `click`, se producen dos eventos `click`, uno por cada pulsación. El resultado exacto depende del evento que escuche el código de `clic.js`. | Pendiente de revisar y probar `clic.js` |
+| 5 | `"7" + 1` al leer personas sin `Number` | El resultado es `"71"` (texto), porque `value` devuelve una cadena y el operador `+` concatena texto. Si se convierte primero con `Number("7") + 1`, el resultado es `8` (número). | Pendiente de probar en el sitio |
+
+**Autoevaluación**
+
+| Indicador | Sí | Aún no |
+|---|:---:|:---:|
+| Registro un evento con `addEventListener`. | | X |
+| Uso el objeto evento (`type`, `target`, `key`) y `preventDefault`. | | X |
+| Uso eventos de mouse: `click`, `dblclick`, `mouseover`, `mouseout`. | | X |
+| Uso eventos de teclado: `keydown` y `keyup`. | | X |
+| Uso `input`, `change` y `submit` en un formulario. | | X |
+| Conecto un formulario con el controlador de la miniaplicación. | | X |
+
+</details>
+
+
+<details>
+<summary><b>Clase 12 · 30/11/2026 · Eventos</b></summary>
+
+**¿Qué pasa?** (prediga y luego compruebe en su sitio)
+
+| # | Situación | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `boton.addEventListener("click", avisar())` | `avisar()` se ejecuta inmediatamente al registrar el evento. Se pasa su valor de retorno en vez de pasar la función. Si no devuelve otra función, el navegador dará un error porque el callback no es válido. Lo correcto es `boton.addEventListener("click", avisar)`. | Pendiente de probar |
+| 2 | `boton.addEventListener("onclick", avisar)` | No se registra el evento correctamente: `addEventListener` espera el nombre sin «on». Debe usarse `"click"`, no `"onclick"`. | Pendiente de probar |
+| 3 | `form.addEventListener("submit", () => { … }) sin preventDefault` | El navegador ejecuta la acción predeterminada del formulario; normalmente envía los datos y recarga o navega la página. Los cambios hechos solo en memoria por JavaScript se pierden. Para evitarlo se recibe el objeto evento y se llama `evento.preventDefault()`. | Pendiente de probar |
+| 4 | `Doble clic en un título de clic.js` | En el `clic.js` de la clase, el doble clic dispara primero dos eventos `click` (se muestra dos veces «Clic en el título…») y después `dblclick`; este último convierte el texto del título a mayúsculas y muestra «Doble clic: ahora dice …». | Pendiente de probar |
+| 5 | `"7" + 1 al leer personas sin Number` | El resultado es `"71"` (texto), porque `value` devuelve una cadena y `+` concatena. Al convertir primero con `Number(campo.value)`, se obtiene `8` al sumar 1. | Pendiente de probar |
+
+**Autoevaluación**
+
+| Indicador | Sí | Aún no |
+|---|---|---|
+| Registro un evento con addEventListener. | | |
+| Uso el objeto evento (type, target, key) y preventDefault. | | |
+| Uso eventos de mouse: click, dblclick, mouseover, mouseout. | | |
+| Uso eventos de teclado: keydown y keyup. | | |
+| Uso input, change y submit en un formulario. | | |
+| Conecto un formulario con el controlador de la miniaplicación. | | |
+
+</details>
+
+<details>
+<summary><b>Clase 13 · 02/12/2026 · Estilos con JavaScript</b></summary>
+
+**¿Qué muestra?** (UA2/S13/predice: prediga y luego compruebe)
+
+| # | Código | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `c.style.color (el color viene del <style>)` | Devuelve `""` (cadena vacía), porque el color verde está definido en la regla CSS `.caja`, no en el atributo `style` del elemento. `element.style` solo lee los estilos en línea. | Pendiente de comprobar en el navegador. |
+| 2 | `c.style.color después de c.style.color = "red"` | Devuelve `"red"`, porque JavaScript escribió directamente el color en el atributo `style` del elemento. | Pendiente de comprobar en el navegador. |
+| 3 | `c.classList.toggle("activa") (no la tiene)` | Agrega la clase `activa` porque todavía no existe en el elemento; la llamada devuelve `true`. | Pendiente de comprobar en el navegador. |
+| 4 | `c.classList.contains("activa")` | Devuelve `true`, porque el paso anterior agregó la clase `activa`. | Pendiente de comprobar en el navegador. |
+| 5 | `c.classList.toggle("activa") otra vez` | Quita la clase `activa` porque ya estaba presente; la llamada devuelve `false`. | Pendiente de comprobar en el navegador. |
+| 6 | `c.className después de add("x") dos veces` | Devuelve `"caja x"`: `x` se agrega una sola vez; `classList.add()` no duplica clases. | Pendiente de comprobar en el navegador. |
+| 7 | `document.body.children.length después de c.style.display = "none"` | Devuelve `2`: los hijos directos de `body` son el párrafo `#caja` y el elemento `script`. `display: none` oculta el párrafo, pero no lo elimina del DOM. | Pendiente de comprobar en el navegador. |
+
+**Autoevaluación**
+
+| Indicador | Sí | Aún no |
+|---|---|---|
+| Cambio propiedades de caja, texto, color y fondo con style. | | |
+| Oculto y muestro con display y muevo con position. | | |
+| Uso classList.add, remove, toggle y contains. | | |
+| Explico por qué conviene classList para los estados. | | |
+| Uso transition en el CSS para animar un cambio de clase. | | |
+
+</details>
+
+<details>
+<summary><b>Clase 14 · 03/12/2026 · Estados de controles</b></summary>
+
+**¿Qué muestra?** (UA2/S14/predice: prediga y luego compruebe)
+
+| # | Código | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `a.checked (marcado en el HTML)` | Devuelve `true`, porque el atributo `checked` del HTML marca inicialmente el radio A. | Pendiente de comprobar en el navegador. |
+| 2 | `a.checked después de b.checked = true` | Devuelve `false`, porque A y B pertenecen al mismo grupo de radios (`name="t"`). Al marcar B desde JavaScript, el navegador desmarca A automáticamente. | Pendiente de comprobar en el navegador. |
+| 3 | `s.value y s.selectedIndex al cargar` | `s.value` devuelve `"x"` y `s.selectedIndex` devuelve `0`, porque la primera opción (X) queda seleccionada al cargar. | Pendiente de comprobar en el navegador. |
+| 4 | `s.value y s.selectedIndex después de s.value = "z"` | `s.value` queda como `""` y `s.selectedIndex` como `-1`, porque no existe ninguna opción con `value="z"` y el select queda sin opción seleccionada. | Pendiente de comprobar en el navegador. |
+| 5 | `cambios después de c.checked = true (¿dispara change?)` | `c.checked` pasa a `true`, pero el contador de eventos `change` permanece en `0`: cambiar la propiedad desde JavaScript no dispara automáticamente el evento `change`. | Pendiente de comprobar en el navegador. |
+| 6 | `clics después de btn.click() (btn está disabled)` | El contador de clics permanece en `0`. Un botón deshabilitado no realiza la activación ni dispara su evento `click`, aunque se llame a `btn.click()` desde JavaScript. | Pendiente de comprobar en el navegador. |
+
+**Autoevaluación**
+
+| Indicador | Sí | Aún no |
+|---|---|---|
+| Leo y cambio checked en radio y checkbox. | | |
+| Encuentro el radio marcado de un grupo. | | |
+| Uso value, selectedIndex y options de un select. | | |
+| Habilito y deshabilito controles con disabled. | | |
+| Sé que asignar desde JS no dispara change y uso reset. | | |
+
+</details>
+
+
+<details>
+<summary><b>Clase 15 · 04/12/2026 · JSON y almacenamiento local</b></summary>
+
+**¿Qué muestra?** (UA2/S15/predice: prediga y luego compruebe)
+
+| # | Código | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `JSON.stringify({ a: 1, b: "dos" })` | Devuelve la cadena `"{\"a\":1,\"b\":\"dos\"}"`: convierte el objeto JavaScript en texto con formato JSON. | Pendiente de comprobar en el navegador. |
+| 2 | `typeof JSON.stringify(o)` | Devuelve `"string"`, porque `JSON.stringify()` produce una cadena de texto. | Pendiente de comprobar en el navegador. |
+| 3 | `JSON.parse('{"x": 5}').x + 1` | Devuelve `6`: `JSON.parse()` convierte el texto en objeto, se obtiene `x` (5) y se suma 1. | Pendiente de comprobar en el navegador. |
+| 4 | `localStorage.getItem("n") + 1 (se guardó 7)` | Devuelve `"71"` (texto): `getItem()` devuelve `"7"` como cadena y `+` concatena la cadena `"1"`. | Pendiente de comprobar en el navegador. |
+| 5 | `Number(localStorage.getItem("n")) + 1` | Devuelve `8`: `Number()` convierte `"7"` en el número 7 y luego se suma 1. | Pendiente de comprobar en el navegador. |
+| 6 | `localStorage.getItem("nada")` | Devuelve `null`, porque no existe una clave llamada `"nada"` en `localStorage`. | Pendiente de comprobar en el navegador. |
+| 7 | `JSON.stringify([1, "a", true])` | Devuelve la cadena `"[1,\"a\",true]"`: convierte el vector en texto JSON. | Pendiente de comprobar en el navegador. |
+
+**Autoevaluación**
+
+| Indicador | Sí | Aún no |
+|---|---|---|
+| Escribo un JSON válido y lo reviso con un validador. | | |
+| Convierto objetos a texto con JSON.stringify y de vuelta con JSON.parse. | | |
+| Guardo y leo datos con setItem y getItem, revisando null. | | |
+| Guardo un vector de objetos en localStorage con JSON. | | |
+| Explico la diferencia entre localStorage, sessionStorage y cookies. | | |
+
+</details>
+
+
+
+<details>
+<summary><b>Clase 16 · 07/12/2026 · Servicios web y geolocalización</b></summary>
+
+**¿Qué muestra?** (UA2/S16/predice, con `const v = [5, 12, 8, 3];`)
+
+| # | Código | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `v.find((x) => x > 6)` | Devuelve `12`, el primer elemento que cumple que es mayor que 6. | Pendiente de comprobar en Live Server. |
+| 2 | `v.filter((x) => x > 6)` | Devuelve `[12, 8]`, un nuevo vector con todos los elementos mayores que 6. | Pendiente de comprobar en Live Server. |
+| 3 | `v.map((x) => x * 2)` | Devuelve `[10, 24, 16, 6]`, un nuevo vector con cada elemento multiplicado por 2. | Pendiente de comprobar en Live Server. |
+| 4 | `v.reduce((s, x) => s + x, 0)` | Devuelve `28`, la suma de todos los elementos del vector. | Pendiente de comprobar en Live Server. |
+| 5 | `v.find((x) => x > 20)` | Devuelve `undefined`, porque ningún elemento es mayor que 20. | Pendiente de comprobar en Live Server. |
+| 6 | `v.slice().sort((a, b) => a - b)` | Devuelve `[3, 5, 8, 12]`, una copia ordenada de menor a mayor. | Pendiente de comprobar en Live Server. |
+| 7 | `v (después de la 6)` | Sigue siendo `[5, 12, 8, 3]`, porque `slice()` crea una copia antes de ordenar y no modifica el vector original. | Pendiente de comprobar en Live Server. |
+
+**Autoevaluación**
+
+| Indicador | Sí | Aún no |
+|---|---|---|
+| Elijo entre find, filter, map, reduce y sort según lo que quiero obtener. | | |
+| Encadeno métodos (filter + sort, filter + map). | | |
+| Leo un archivo JSON con fetch y uso los datos dentro de then. | | |
+| Explico por qué la respuesta de fetch llega después. | | |
+| Pido la ubicación con getCurrentPosition y programo el error. | | |
+
+</details>
+
+
+
+
+<details>
+<summary><b>Clase 17 · 08/12/2026 · Material de estudio (sin clase)</b></summary>
+
+**¿Qué muestra?** (UA2/S17/predice: prediga y luego compruebe)
+
+| # | Código | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `JSON.stringify(pedido)` | `{"cliente":"Ana","total":4500}` | Sí |
+| 2 | `JSON.parse('{"n": 4}').n * 2` | `8` | Sí |
+| 3 | `localStorage.getItem("cantidad") + 1 (se guardó 3)` | `31` | Sí |
+| 4 | `localStorage.getItem("color")` | `null` | Sí |
+| 5 | `precios.filter((p) => p >= 3000).length` | `2` | Sí |
+| 6 | `precios.find((p) => p < 2000)` | `1500` | Sí |
+| 7 | `precios.reduce((s, p) => s + p, 0)` | `11000` | Sí |
+| 8 | `precios.map((p) => p / 1000)` | `[3, 1.5, 4.5, 2]` | Sí |
+
+**Explicación breve**
+
+1. `JSON.stringify` convierte el objeto en texto JSON.
+2. `JSON.parse` convierte el texto en objeto; su propiedad `n` vale 4 y 4 × 2 = 8.
+3. `getItem` devuelve texto (`"3"`), por eso `"3" + 1` concatena y produce `"31"`.
+4. La clave `color` no existe, así que devuelve `null`.
+5. Cumplen 3000 y 4500: hay 2 precios.
+6. `find` devuelve el primer precio menor que 2000: 1500.
+7. La suma de los cuatro precios es 11000.
+8. `map` divide cada precio entre 1000 y devuelve un nuevo vector.
+
+**Autoevaluación**
+
+| Indicador | Sí | Aún no |
+|---|---|---|
+| Guardo y recupero un objeto en localStorage con JSON. | | |
+| Guardo la ubicación de la persona en localStorage. | | |
+| Leo un JSON con fetch y lo filtro, ordeno y sumo con métodos de vectores. | | |
+| Recuerdo la elección de un select con localStorage. | | |
+
+</details>
+
+
 
 
 > 📌 **AQUÍ SE PEGAN LOS BLOQUES NUEVOS.** Pegue el bloque de cada clase (desde `<details>` hasta `</details>`) justo **arriba** de este aviso. El aviso queda siempre al final de la sección.

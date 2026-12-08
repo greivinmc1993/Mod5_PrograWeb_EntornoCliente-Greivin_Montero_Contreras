@@ -1,0 +1,69 @@
+/* S14 · Estilos de la lista de ideas. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem;
+  color: #232323;
+  background: #FAF7F2;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.contenedor {
+  width: min(100%, 48rem);
+  margin: 3rem auto;
+  padding: 2rem;
+  border: 1px solid #DDD5C8;
+  border-radius: 0.8rem;
+  background: #fff;
+  box-shadow: 0 0.3rem 1rem rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  color: #3D5A40;
+}
+
+.entrada {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+label {
+  flex-basis: 100%;
+  font-weight: 600;
+}
+
+input {
+  flex: 1 1 16rem;
+  min-width: 0;
+  padding: 0.8rem;
+  border: 1px solid #BDB5A8;
+  border-radius: 0.4rem;
+  font: inherit;
+}
+
+button {
+  padding: 0.8rem 1.2rem;
+  border: 0;
+  border-radius: 0.4rem;
+  color: #fff;
+  background: #3D5A40;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+  filter: grayscale(0.7);
+}
+
+li {
+  margin: 0.5rem 0;
+  padding: 0.4rem;
+}

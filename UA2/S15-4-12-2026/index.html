@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notas rápidas · S15</title>
+  <link rel="stylesheet" href="css/notas.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Notas rápidas</h1>
+    <p class="controles">
+      <label class="sr-only" for="nota">Escriba una nota</label>
+      <input type="text" id="nota" placeholder="Escriba una nota">
+      <button type="button" id="agregar">Agregar</button>
+      <button type="button" id="borrar">Borrar todo</button>
+    </p>
+    <ul id="lista"></ul>
+    <p id="cuenta" role="status" aria-live="polite"></p>
+  </main>
+  <script src="js/notas.js"></script>
+</body>
+</html>

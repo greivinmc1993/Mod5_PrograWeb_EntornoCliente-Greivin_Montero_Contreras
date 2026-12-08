@@ -12,6 +12,7 @@
 
   <link rel="icon" href="recursos/favicon.png" type="image/png">
   <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/interaccion.css">
 </head>
 
 <body>
@@ -130,6 +131,11 @@
             </p>
           </fieldset>
 
+          <!-- S14 · Resumen que se actualiza con taller, cupos y nivel -->
+          <p class="resumen-cupo" role="status" aria-live="polite">
+            Elija un taller para ver el resumen.
+          </p>
+
           <p class="campo">
             <label for="alergias" class="campo-etiqueta">Alergias o restricciones</label>
             <textarea id="alergias" name="alergias" class="campo-entrada"
@@ -149,11 +155,19 @@
         </fieldset>
 
         <p class="fila-botones">
-          <button type="submit" class="boton boton-principal">Enviar solicitud</button>
+          <button type="submit" class="boton boton-principal" disabled>Enviar solicitud</button>
           <button type="reset" class="boton boton-secundario">Limpiar</button>
         </p>
 
       </form>
+    </section>
+
+    <!-- S10 · Vista de la miniaplicación MVC -->
+    <section id="grupo" class="seccion">
+      <h2 class="seccion-titulo">Grupo en formación</h2>
+      <p id="estado-grupo"></p>
+      <ul id="lista-grupo"></ul>
+      <p id="aviso-grupo" role="status" aria-live="polite"></p>
     </section>
 
     <!-- ═══ UBICACIÓN ═══ -->
@@ -217,11 +231,22 @@
 
     <p class="pie-creditos"><small>&copy; 2026 · Casa Tomillo</small></p>
   </footer>
-  <!-- <script src="js/planpago.js"></script> -->
+  <!-- S10: modelo, vista, controlador y arranque MVC -->
   <script src="js/mvc/modelo.js"></script>
-  <script src="js/mvc/vista1.js"></script>
-  <script src="js/mvc/controlador1.js"></script>
+  <script src="js/mvc/vista.js"></script>
+  <script src="js/mvc/controlador.js"></script>
   <script src="js/mvc/grupo.js"></script>
+
+  <!-- S10: lectura de los controles del formulario -->
+  <script src="js/formulario.js"></script>
+
+  <!-- S12: evento submit para inscribir en el grupo -->
+  <script src="js/inscribir.js"></script>
+
+  <!-- S14: estados dependientes, resumen en vivo y botón condicionado -->
+  <script src="js/estados.js"></script>
+  <!-- S15: el formulario recuerda nombre y correo -->
+  <script src="js/recordar.js"></script>
 </body>
 
 </html>

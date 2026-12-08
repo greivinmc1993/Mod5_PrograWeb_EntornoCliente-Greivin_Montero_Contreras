@@ -1,25 +1,16 @@
+// S10 · Arranque de la miniaplicación MVC de Casa Tomillo.
 
-// grupo.js
-// ARRANQUE: ponemos en funcionamiento la aplicación.
-
-// Creamos el modelo con el nombre del taller.
 const modelo = new Grupo("Masa madre");
-
-// Creamos la vista.
 const vista = new VistaGrupo();
-
-// Creamos el controlador y le entregamos modelo y vista.
 const controlador = new ControladorGrupo(modelo, vista);
 
-
-// Realizamos las inscripciones.
-
+// Datos de demostración de la práctica: Marta (3), Jorge (4).
 controlador.inscribir("Marta Solís", 3);
-
 controlador.inscribir("Jorge Vega", 4);
 
+// Esta inscripción de 2 personas se rechaza porque solo queda 1 cupo.
+// El mensaje permite comprobar el método error() de la vista.
 controlador.inscribir("Elena Ruiz", 2);
 
-
-// Mostramos el resultado final.
+// Dibuja el estado final: Masa madre · 7 de 8.
 controlador.actualizar();

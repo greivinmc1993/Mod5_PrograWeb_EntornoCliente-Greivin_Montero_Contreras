@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S14 · Agregar a la lista</title>
+  <link rel="stylesheet" href="css/agregar.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Ideas para sesiones</h1>
+    <p class="entrada">
+      <label for="idea">Escriba una idea:</label>
+      <input type="text" id="idea" placeholder="Escriba una idea...">
+      <button type="button" id="agregar" disabled>Agregar</button>
+    </p>
+    <ul id="ideas" aria-live="polite"></ul>
+  </main>
+  <script src="js/agregar.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "cafeteria": "La Esquina",
+  "productos": [
+    { "nombre": "Café negro", "tipo": "bebida", "precio": 1200, "hay": true },
+    { "nombre": "Capuchino", "tipo": "bebida", "precio": 1800, "hay": true },
+    { "nombre": "Batido de fresa", "tipo": "bebida", "precio": 2200, "hay": false },
+    { "nombre": "Gallo pinto", "tipo": "comida", "precio": 3500, "hay": true },
+    { "nombre": "Empanada", "tipo": "comida", "precio": 1500, "hay": true }
+  ]
+}

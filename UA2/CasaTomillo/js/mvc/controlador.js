@@ -1,44 +1,26 @@
-
-// controlador.js
-// CONTROLADOR: conecta el modelo con la vista.
+// S10 · Controlador MVC
+// Conecta el modelo Grupo con la vista VistaGrupo.
 
 class ControladorGrupo {
+  constructor(modelo, vista) {
+    this.modelo = modelo;
+    this.vista = vista;
+  }
 
-    // Recibe el modelo y la vista.
-    constructor(modelo, vista) {
+  inscribir(nombre, personas) {
+    const nuevaInscripcion = new Inscripcion(nombre, personas);
+    const aceptada = this.modelo.agregar(nuevaInscripcion);
 
-        this.modelo = modelo;
-        this.vista = vista;
+    if (!aceptada) {
+      this.vista.error(`No hay cupo para ${nombre} (${personas})`);
+      return false;
     }
 
+    this.vista.limpiarError();
+    return true;
+  }
 
-    // Intenta inscribir personas en el grupo.
-
-    inscribir(nombre, personas) {
-
-        // Creamos un nuevo objeto de inscripción.
-        const nuevaInscripcion = new Inscripcion(
-            nombre,
-            personas
-        );
-
-        // Intentamos agregarlo al modelo.
-        const aceptada = this.modelo.agregar(nuevaInscripcion);
-
-        // Si el modelo rechaza la inscripción, mostramos el error.
-        if (!aceptada) {
-
-            this.vista.error(
-                `No hay cupo para ${nombre} (${personas})`
-            );
-        }
-    }
-
-
-    // Actualiza la información que muestra la vista.
-
-    actualizar() {
-
-        this.vista.mostrar(this.modelo);
-    }
+  actualizar() {
+    this.vista.mostrar(this.modelo);
+  }
 }
