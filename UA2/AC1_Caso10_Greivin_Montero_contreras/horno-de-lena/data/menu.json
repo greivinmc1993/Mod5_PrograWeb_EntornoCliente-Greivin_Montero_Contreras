@@ -1,0 +1,21 @@
+{
+  "negocio": "Pizzería Horno de Leña",
+  "menu": [
+    { "codigo": "PZ-01", "nombre": "Pizza de pepperoni", "categoria": "pizza",
+      "precio": 9500, "disponible": true, "destacado": true },
+    { "codigo": "PZ-02", "nombre": "Pizza hawaiana", "categoria": "pizza",
+      "precio": 9800, "disponible": true, "destacado": false },
+    { "codigo": "PZ-03", "nombre": "Pizza vegetariana", "categoria": "pizza",
+      "precio": 10500, "disponible": true, "destacado": false },
+    { "codigo": "PZ-04", "nombre": "Pizza de la casa", "categoria": "pizza",
+      "precio": 12500, "disponible": false, "destacado": false },
+    { "codigo": "PZ-05", "nombre": "Refresco natural", "categoria": "bebida",
+      "precio": 1800, "disponible": true, "destacado": false },
+    { "codigo": "PZ-06", "nombre": "Gaseosa 1,5 L", "categoria": "bebida",
+      "precio": 2200, "disponible": true, "destacado": false },
+    { "codigo": "PZ-07", "nombre": "Calzone de Nutella", "categoria": "postre",
+      "precio": 4500, "disponible": true, "destacado": false },
+    { "codigo": "PZ-08", "nombre": "Helado de la casa", "categoria": "postre",
+      "precio": 2500, "disponible": false, "destacado": false }
+  ]
+}
